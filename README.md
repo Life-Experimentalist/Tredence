@@ -36,3 +36,7 @@ Guidelines for contributing to the project.
 
 ## License
 Information about the project's license.
+
+---
+
+Built by [Krishna GSVV](https://vkrishna04.me).
